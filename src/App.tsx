@@ -19,7 +19,7 @@ const Step8Page2 = lazy(() => import('./pages/Step8Page2'))
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Suspense
         fallback={<div className="flex min-h-screen items-center justify-center">Loading…</div>}
       >

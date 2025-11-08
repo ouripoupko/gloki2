@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../utils/asset'
 
 const Step5Page2: React.FC = () => {
   return (
@@ -29,7 +30,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Logo Dark July 2025 1"
         className="LogoDarkJuly20251 w-24 h-11 left-[19px] top-[13px] absolute"
-        src="/Logo Dark July 2025 1.png"
+        src={asset('Logo Dark July 2025 1.png')}
       />
       <div
         data-layer="Text"
@@ -127,7 +128,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-3.5 h-3.5 left-[351px] top-[221.50px] absolute rounded-full border border-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="Ellipse 68"
@@ -462,7 +463,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[31px] top-[546.23px] absolute rounded-full outline outline-1 outline-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="Ellipse 68"
@@ -481,7 +482,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[31px] top-[578.32px] absolute rounded-full border border-teal-500"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="Ellipse 68"
@@ -500,7 +501,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[124px] top-[546.32px] absolute rounded-full border border-teal-500"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="Ellipse 68"
@@ -519,7 +520,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[124px] top-[578.32px] absolute rounded-full border border-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="Ellipse 68"
@@ -538,7 +539,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[239px] top-[546.32px] absolute rounded-full border border-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="text"
@@ -549,7 +550,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[239px] top-[578.40px] absolute rounded-full border border-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="text"
@@ -560,7 +561,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[332px] top-[546.40px] absolute rounded-full border border-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="text"
@@ -571,7 +572,7 @@ const Step5Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-4 h-4 left-[332px] top-[578.40px] absolute rounded-full border border-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="Rectangle 78"

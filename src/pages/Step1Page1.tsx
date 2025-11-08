@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../utils/asset'
 
 const Step1Page1: React.FC = () => (
   <div
@@ -25,7 +26,7 @@ const Step1Page1: React.FC = () => (
     <img
       data-layer="Logo Dark July 2025 1"
       className="w-24 h-11 left-[19px] top-[13px] absolute"
-      src="/Logo Dark July 2025 1.png"
+      src={asset('Logo Dark July 2025 1.png')}
       alt="Gloki logo"
     />
     <div
@@ -51,7 +52,7 @@ const Step1Page1: React.FC = () => (
     <img
       data-layer="Rectangle 115"
       className="w-96 h-52 left-[38px] top-[646px] absolute rounded-xl outline outline-4 outline-sky-800"
-      src="/Rectangle 115.png"
+      src={asset('Rectangle 115.png')}
       alt="Gloki community"
     />
     <div

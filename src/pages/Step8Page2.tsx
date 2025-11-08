@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../utils/asset'
 
 const Step8Page2: React.FC = () => {
   return (
@@ -29,7 +30,7 @@ const Step8Page2: React.FC = () => {
       <img
         data-layer="Logo Dark July 2025 1"
         className="LogoDarkJuly20251 w-24 h-11 left-[19px] top-[13px] absolute"
-        src="/Logo Dark July 2025 1.png"
+        src={asset('Logo Dark July 2025 1.png')}
       />
       <div
         data-layer="Text"
@@ -127,7 +128,7 @@ const Step8Page2: React.FC = () => {
       <img
         data-layer="Ellipse 80"
         className="Ellipse80 w-3.5 h-3.5 left-[351px] top-[221.50px] absolute rounded-full border border-white"
-        src="/Ellipse 80.png"
+        src={asset('Ellipse 80.png')}
       />
       <div
         data-layer="Ellipse 68"
@@ -527,4 +528,3 @@ const Step8Page2: React.FC = () => {
 }
 
 export default Step8Page2
-

@@ -1,4 +1,5 @@
 import React from 'react'
+import { asset } from '../utils/asset'
 
 const Home: React.FC = () => (
   <div data-layer="Home" className="Home w-full h-[932px] relative bg-slate-900 overflow-hidden">
@@ -486,7 +487,7 @@ const Home: React.FC = () => (
     <img
       data-layer="Logo Dark July 2025 1"
       className="LogoDarkJuly20251 w-24 h-11 left-[19px] top-[13px] absolute"
-      src="/Logo Dark July 2025 1.png"
+      src={asset('Logo Dark July 2025 1.png')}
     />
   </div>
 )
