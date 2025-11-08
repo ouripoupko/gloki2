@@ -1,0 +1,11 @@
+node_modules
+dist
+.next
+.turbo
+.pnp.cjs
+.pnp.loader.mjs
+coverage
+build
+*.svg
+design/
+
